@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+
+*.user
+*.suo
+*.cache
+
+Properties/PublishProfiles/*.pubxml.user
+
+appsettings.Development.json
+
+logs/
+
+*.pdb
+
+TestResults/

@@ -1,0 +1,14 @@
+﻿namespace procurement_management_sys.Models.MASTERS
+{
+    public class M_CATEGORY_MASTER
+    {
+        public string? Category_Code_Int { get; set; }
+        public string? Category_Code { get; set; }
+        public string? Category_Name { get; set; }
+        public string? Is_Active { get; set; }
+        public string? Created_By { get; set; }
+        public string? Created_On { get; set; }
+        public string? Updated_By { get; set; }
+        public string? Updated_On { get; set; }
+    }
+}
